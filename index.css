@@ -1,0 +1,68 @@
+:root{
+  --bg: #f7fafc;
+  --card-bg: #ffffff;
+  --muted: #666666;
+  --accent: #2563eb;
+}
+
+html, body, #root {
+  height: 100%;
+  margin: 0;
+  font-family: Inter, ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;
+  background: var(--bg);
+  color: #111827;
+}
+
+.app-wrap {
+  max-width: 1000px;
+  margin: 32px auto;
+  padding: 16px;
+}
+
+.app-header {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.app-header p {
+  color: var(--muted);
+  margin-top: 6px;
+}
+
+.card-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 16px;
+}
+
+.btn {
+  display: inline-block;
+  margin-top: 10px;
+  padding: 8px 12px;
+  border-radius: 8px;
+  border: none;
+  background: var(--accent);
+  color: white;
+  cursor: pointer;
+}
+
+.app-footer {
+  text-align: center;
+  margin-top: 24px;
+  color: var(--muted);
+}
+
+.card-form input,
+.card-form textarea {
+  width: 100%;
+  padding: 8px;
+  margin-top: 6px;
+  border-radius: 6px;
+  border: 1px solid #e5e7eb;
+  box-sizing: border-box;
+}
+
+.card-form label {
+  display: block;
+  margin-bottom: 10px;
+}

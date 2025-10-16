@@ -1,0 +1,5 @@
+/* small adjustments specific to App */
+.app-wrap img {
+  max-width: 100%;
+  display: block;
+}
